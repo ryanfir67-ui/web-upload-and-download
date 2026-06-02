@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Google Drive Upload Download</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <div>
+        <p class="badge">Google Drive Manager</p>
+        <h1>Upload & Download File ke Google Drive</h1>
+        <p class="desc">Web sederhana untuk mengunggah, melihat, mengunduh, dan menghapus file dari Google Drive.</p>
+      </div>
+      <a id="loginBtn" class="btn secondary" href="/auth/google">Hubungkan Google Drive</a>
+    </section>
+
+    <section class="card">
+      <h2>Upload File</h2>
+      <form id="uploadForm">
+        <label class="dropzone">
+          <input type="file" id="fileInput" name="file" required />
+          <span id="fileText">Klik untuk pilih file</span>
+        </label>
+        <button class="btn" type="submit">Upload ke Drive</button>
+      </form>
+      <p id="message"></p>
+    </section>
+
+    <section class="card">
+      <div class="row">
+        <h2>File di Drive</h2>
+        <button id="refreshBtn" class="btn small">Refresh</button>
+      </div>
+      <div id="fileList" class="file-list"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

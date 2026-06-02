@@ -1,0 +1,5 @@
+node_modules/
+.env
+token.json
+temp_uploads/*
+!temp_uploads/.gitkeep
